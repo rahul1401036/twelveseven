@@ -1,0 +1,9 @@
+{
+  "git_hosting_providers": [
+    {
+      "provider": "github",
+      "name": "My GitHub Enterprise",
+      "base_url": "https://github.com",
+    },
+  ],
+}
