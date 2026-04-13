@@ -1,0 +1,15 @@
+.git
+.gitignore
+.venv
+.vscode
+.agents
+.dist
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.log
+tests
+myPlan
+README.md
+BACKEND_README.md
